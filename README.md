@@ -32,7 +32,6 @@ I enjoy building practical web applications using Java, Spring Boot, MySQL, and 
 ### 1. QuickQ – Smart Queue Management System
 
 <p>
-  <a href="https://quickq-qcyr.onrender.com"><img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Project-00A86B?style=for-the-badge" alt="Live Demo"/></a>
   <a href="https://github.com/Vedantdhewale07/QuickQ"><img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github" alt="Source Code"/></a>
 </p>
 
