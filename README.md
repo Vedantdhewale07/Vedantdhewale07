@@ -1,4 +1,4 @@
-# Vedant Dheewale
+# Vedant Dhewale
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Java+%26+Spring+Boot+Developer;Building+Real+World+Applications" alt="Typing SVG"/>
