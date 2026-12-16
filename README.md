@@ -8,7 +8,6 @@
   <a href="https://www.linkedin.com/in/vedant-dhewale-950157321"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/Vedantdhewale07"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
   <a href="mailto:vedantdhewale03@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://quickq-qcyr.onrender.com"><img src="https://img.shields.io/badge/Live_Projects-46A29F?style=for-the-badge&logo=render&logoColor=white" alt="Live Projects"/></a>
 </p>
 
 ---
@@ -32,7 +31,8 @@ I enjoy building practical web applications using Java, Spring Boot, MySQL, and 
 ### 1. QuickQ – Smart Queue Management System
 
 <p>
-  <a href="https://github.com/Vedantdhewale07/QuickQ"><img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github" alt="Source Code"/></a>
+  <a href="https://quickq-qcyr.onrender.com"><img src="https://img.shields.io/badge/LIVE_DEMO-00A86B?style=for-the-badge&logo=render&logoColor=white" alt="QuickQ Live Demo"/></a>
+  <a href="https://github.com/Vedantdhewale07/QuickQ"><img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="QuickQ Source Code"/></a>
 </p>
 
 A smart banking queue management application designed to reduce customer waiting time.
@@ -50,7 +50,8 @@ A smart banking queue management application designed to reduce customer waiting
 ### 2. ScrapCycle – Smart Waste Management & Recycling Marketplace
 
 <p>
-  <a href="https://github.com/Vedantdhewale07/ScrapCycle"><img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github" alt="Source Code"/></a>
+  <a href="https://scrapcycle.onrender.com"><img src="https://img.shields.io/badge/LIVE_DEMO-00A86B?style=for-the-badge&logo=render&logoColor=white" alt="ScrapCycle Live Demo"/></a>
+  <a href="https://github.com/Vedantdhewale07/ScrapCycle"><img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="ScrapCycle Source Code"/></a>
 </p>
 
 A recycling marketplace connecting customers, collectors and recyclers through a digital platform.
@@ -68,8 +69,8 @@ A recycling marketplace connecting customers, collectors and recyclers through a
 ### 3. SkillSwap – Skill Exchange Platform
 
 <p>
-  <a href="https://skillswap-fxab.onrender.com"><img src="https://img.shields.io/badge/LIVE_DEMO-Visit_Project-00A86B?style=for-the-badge" alt="Live Demo"/></a>
-  <a href="https://github.com/Vedantdhewale07/SkillSwap"><img src="https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github" alt="Source Code"/></a>
+  <a href="https://skillswap-fxab.onrender.com"><img src="https://img.shields.io/badge/LIVE_DEMO-00A86B?style=for-the-badge&logo=render&logoColor=white" alt="SkillSwap Live Demo"/></a>
+  <a href="https://github.com/Vedantdhewale07/SkillSwap"><img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" alt="SkillSwap Source Code"/></a>
 </p>
 
 A web-based platform designed to connect people and facilitate skill sharing.
@@ -150,10 +151,12 @@ A web-based platform designed to connect people and facilitate skill sharing.
   <img width="70%" src="https://streak-stats.demolab.com?user=Vedantdhewale07&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
 </p>
 
+---
+
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Vedantdhewale07&theme=github-compact&hide_border=true" alt="GitHub Contribution Activity Graph"/>
+  <img width="100%" src="https://gitshine.com/graph?username=Vedantdhewale07&theme=github-compact&hide_border=true" alt="GitHub Contribution Activity Graph"/>
 </p>
 
 ---
