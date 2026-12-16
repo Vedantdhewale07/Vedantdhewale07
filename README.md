@@ -15,7 +15,7 @@
 
 ## 🚀 About Me
 
-I'm **Vedant Dheewale**, a developer interested in Full Stack Development, Backend Engineering, and intelligent technology solutions.
+I'm **Vedant Dhewale**, a developer interested in Full Stack Development, Backend Engineering, and intelligent technology solutions.
 
 I enjoy building practical web applications using Java, Spring Boot, MySQL, and modern web technologies.
 
