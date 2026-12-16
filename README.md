@@ -1,4 +1,7 @@
 # Vedant Dheewale
+<p align="center">
+  <img src="https://img.shields.io/badge/TEST-Working-brightgreen?style=for-the-badge" alt="Test Badge">
+</p>
 
 \<p align="center">
 &#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Java+%26+Spring+Boot+Developer;Building+Real+World+Applications;Technology+%26+Innovation](https://readme-typing-svg.demolab.com?font=Inter\&weight=600\&size=24\&pause=1000\&color=FFFFFF\&center=true\&vCenter=true\&width=700\&lines=Full+Stack+Developer;Java+%26+Spring+Boot+Developer;Building+Real+World+Applications;Technology+%26+Innovation)" alt="Typing SVG"/>
